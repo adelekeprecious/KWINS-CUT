@@ -10,12 +10,24 @@ body{
     color:#2d1b0f;
 }
 
+.header {
+    width: 100%;
+    background: #f8f6f2;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
 /* NAVBAR */
 
 .navbar{
+     /* width: 90%; */
+    /* max-width: 1450px; */
     display:flex;
     justify-content:space-between;
     align-items:center;
+     min-height: 65px;
+     margin: auto;
     padding:10px 8%;
     background:#f2f2f2;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
@@ -23,7 +35,7 @@ body{
 
 .logo img{
     height: 90px;
-     width:90px;
+     width:80px;
 }
 
 .nav-links{
@@ -33,6 +45,7 @@ body{
 }
 
 .nav-links a{
+    position: relative;
      text-decoration: none;
     color: #4a2d1f;
     font-weight: 500;
@@ -226,17 +239,29 @@ body{
 footer{
     background:black;
     color:white;
+    /* padding: 70px 8%; */
 }
 
-.footer-container{
-    padding:50px 1%;
+.footer-content{
+    padding:40px 1%;
     display:grid;
     grid-template-columns:
-    1fr 1fr 1fr 1fr 1fr 1fr;
+    1fr 1fr 1fr 1fr 1fr;
     gap:20px;
     align-items: center;
     justify-content: center;
 }
+
+
+/* .footer-content{
+display:grid;
+grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+gap:20px ;
+align-items: center;
+justify-content: center;
+padding: 40px 1%;
+} */
+
 
 .footer-logo img{
     width:160px;
@@ -246,8 +271,8 @@ footer{
 .footer-links{
     display:flex;
     flex-direction:column;
-    justify-content: center;
-    align-items: center;
+    /* justify-content: center;
+    align-items: center; */
 }
 
 .footer-links h4{
@@ -289,10 +314,10 @@ footer{
 
     .hero,
     .about-content,
-    .footer-container{
-        grid-template-columns:1fr;
+    .footer-content{
+        grid-template-columns:1fr ;
     }
-   .nav{
+   /* .nav{
         flex-direction:column;
         gap: 20px;
         /* justify-self:center;
@@ -307,26 +332,23 @@ footer{
         padding:2px;
         align-self: baseline;
         justify-self:center; */
-    }
+    } */
 
-    .nav-links{
+    /* .nav-links{
         flex-wrap:flex;
         justify-content:center;
         gap: 2px;
         align-items:contain;
         justify-self:center;
-    }
-    
-
-   
-
+    } */
     .hero-images{
         margin-top:50px;
     }
-     .footer-container{
-        grid-template-columns:1fr 1fr 1fr;
+     .footer-content{
+        grid-template-columns:1fr 1fr;
+        /* text-align: center;
+        gap: 40px; */
     }
-
     .collection-grid{
         grid-template-columns:1fr;
     }
@@ -334,4 +356,3 @@ footer{
     .hero h1{
         font-size:3.5rem;
     }
-}
